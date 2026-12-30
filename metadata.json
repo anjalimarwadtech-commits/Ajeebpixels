@@ -1,0 +1,6 @@
+{
+  "name": "AjeebPixels",
+  "description": "WEIRD. WONDERFUL. PIXEL-PERFECT. A colourful universe of cute 3D animations, nursery rhymes, funny cartoon stories and playful learning adventures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1537 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AjeebPixels — WEIRD. WONDERFUL. PIXEL-PERFECT.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Fredoka:wght@500;600;700&amp;family=Nunito:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style data-stitch-original-href="970a27e359f61457===../../css/styles.css">/* ==========================================================================
+   AjeebPixels — Official Brand Stylesheet (Pure CSS3)
+   Palette: Deep Purple #100B2B, Royal Purple #6429D9, Electric Blue #2589FF,
+            Pink #F04CCB, Cyan #55E8FF, Lavender #E9DDFF, White #FFFFFF
+   Typography: Fredoka (Headings), Nunito (Body), Baloo 2 (Playful Highlights)
+   ========================================================================== */
+
+:root {
+  --ap-deep-purple: #100B2B;
+  --ap-royal-purple: #6429D9;
+  --ap-electric-blue: #2589FF;
+  --ap-pink: #F04CCB;
+  --ap-pink-deep: #D92BB2;
+  --ap-cyan: #55E8FF;
+  --ap-lavender: #E9DDFF;
+  --ap-lavender-soft: #F6F1FF;
+  --ap-white: #FFFFFF;
+  --ap-ink: #100B2B;
+  --ap-ink-muted: #4A3D6B;
+
+  --ap-font-display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --ap-font-playful: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --ap-font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+
+  --ap-radius-sm: 14px;
+  --ap-radius-md: 22px;
+  --ap-radius-lg: 28px;
+  --ap-radius-xl: 36px;
+  --ap-radius-pill: 9999px;
+
+  --ap-shadow-soft: 0 12px 32px rgba(16, 11, 43, 0.10);
+  --ap-shadow-card: 0 18px 42px rgba(100, 41, 217, 0.12), 0 4px 14px rgba(16, 11, 43, 0.06);
+  --ap-shadow-pink: 0 14px 32px rgba(240, 76, 203, 0.34);
+  --ap-shadow-cyan: 0 14px 32px rgba(85, 232, 255, 0.30);
+
+  --ap-max-width: 1180px;
+  --ap-transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--ap-font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ap-ink);
+  background-color: var(--ap-lavender-soft);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  opacity: 1;
+  transition: opacity 0.26s ease, transform 0.26s ease;
+}
+
+body.is-leaving .page-shell {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--ap-font-display);
+  margin: 0;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+}
+
+.playful-highlight {
+  font-family: var(--ap-font-playful);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--ap-max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ==========================================================================
+   Sticky Navigation Bar
+   ========================================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(16, 11, 43, 0.96);
+  border-bottom: 2px solid rgba(85, 232, 255, 0.22);
+  box-shadow: 0 8px 28px rgba(16, 11, 43, 0.35);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 80px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--ap-font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--ap-white);
+  transition: transform var(--ap-transition);
+  flex-shrink: 0;
+}
+
+.brand-logo:hover {
+  transform: scale(1.03);
+}
+
+.brand-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid var(--ap-cyan);
+  box-shadow: 0 0 16px rgba(85, 232, 255, 0.45);
+}
+
+.brand-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.brand-wordmark .accent-cyan {
+  color: var(--ap-cyan);
+}
+
+.brand-wordmark .accent-pink {
+  color: var(--ap-pink);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: var(--ap-radius-pill);
+  font-family: var(--ap-font-playful);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ap-lavender);
+  background: transparent;
+  transition: background-color var(--ap-transition), color var(--ap-transition), transform var(--ap-transition), box-shadow var(--ap-transition);
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  background: rgba(100, 41, 217, 0.45);
+  color: var(--ap-white);
+  transform: translateY(-2px);
+}
+
+.nav-link.active {
+  background: linear-gradient(135deg, #531FC2 0%, #1B5FD9 100%);
+  color: var(--ap-white);
+  box-shadow: 0 6px 18px rgba(37, 137, 255, 0.38);
+}
+
+.nav-explore-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 8px;
+  padding: 10px 18px;
+  border-radius: var(--ap-radius-pill);
+  font-family: var(--ap-font-playful);
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  background: linear-gradient(135deg, #B81D96 0%, #6429D9 100%);
+  color: var(--ap-white);
+  box-shadow: var(--ap-shadow-pink);
+  transition: transform var(--ap-transition), box-shadow var(--ap-transition);
+  white-space: nowrap;
+}
+
+.nav-explore-cta:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 12px 28px rgba(240, 76, 203, 0.5);
+}
+
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  border: 2px solid rgba(85, 232, 255, 0.35);
+  background: rgba(100, 41, 217, 0.3);
+  color: var(--ap-white);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Buttons & Badges
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: var(--ap-radius-pill);
+  font-family: var(--ap-font-playful);
+  font-size: 1.04rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: transform var(--ap-transition), box-shadow var(--ap-transition), background-color var(--ap-transition);
+  text-align: center;
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+.btn-pink {
+  background: linear-gradient(135deg, #B81D96 0%, #6429D9 100%);
+  color: var(--ap-white);
+  box-shadow: var(--ap-shadow-pink);
+}
+
+.btn-cyan {
+  background: var(--ap-cyan);
+  color: var(--ap-deep-purple);
+  box-shadow: var(--ap-shadow-cyan);
+}
+
+.btn-blue {
+  background: linear-gradient(135deg, #1B5FD9 0%, #531FC2 100%);
+  color: var(--ap-white);
+  box-shadow: 0 12px 28px rgba(37, 137, 255, 0.35);
+}
+
+.btn-outline-light {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--ap-white);
+  border: 2px solid rgba(85, 232, 255, 0.55);
+}
+
+.btn-outline-light:hover {
+  background: rgba(85, 232, 255, 0.18);
+}
+
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  border-radius: var(--ap-radius-pill);
+  font-family: var(--ap-font-playful);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.badge-glow-dark {
+  background: rgba(16, 11, 43, 0.55);
+  color: var(--ap-cyan);
+  border: 1.5px solid rgba(85, 232, 255, 0.55);
+}
+
+.badge-coming-soon {
+  background: linear-gradient(135deg, #A61888 0%, #531FC2 100%);
+  color: var(--ap-white);
+  box-shadow: 0 6px 16px rgba(166, 24, 136, 0.32);
+}
+
+/* ==========================================================================
+   Magical Hero & Pixel Universe
+   ========================================================================== */
+
+.hero-universe {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #100B2B 0%, #3a177a 52%, #19459e 100%);
+  color: var(--ap-white);
+  padding: 72px 0 88px;
+}
+
+.hero-perspective-grid {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 150px;
+  background-image:
+    linear-gradient(to right, rgba(240, 76, 203, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(85, 232, 255, 0.20) 1px, transparent 1px);
+  background-size: 48px 28px;
+  transform: perspective(360px) rotateX(55deg);
+  transform-origin: bottom center;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.pixel-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.floating-pixel {
+  position: absolute;
+  border-radius: 4px;
+  opacity: 0.24;
+  animation: floatPixel var(--dur, 7s) ease-in-out infinite alternate;
+}
+
+.floating-star {
+  position: absolute;
+  color: var(--ap-white);
+  opacity: 0.42;
+  animation: twinkleStar var(--dur, 4s) ease-in-out infinite;
+  user-select: none;
+}
+
+@keyframes floatPixel {
+  0% { transform: translateY(0px) rotate(0deg) scale(1); }
+  100% { transform: translateY(-20px) rotate(12deg) scale(1.08); }
+}
+
+@keyframes twinkleStar {
+  0%, 100% { opacity: 0.35; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.18); }
+}
+
+@keyframes floatMascot {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.hero-title {
+  font-size: clamp(2.35rem, 4.2vw, 3.6rem);
+  font-weight: 700;
+  color: var(--ap-white);
+  text-shadow: 0 6px 24px rgba(16, 11, 43, 0.55);
+}
+
+.hero-tagline {
+  font-family: var(--ap-font-playful);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--ap-cyan);
+}
+
+.hero-desc {
+  font-size: 1.12rem;
+  color: var(--ap-lavender);
+  max-width: 560px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.hero-visual-stack {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-banner-frame {
+  width: 100%;
+  border-radius: var(--ap-radius-xl);
+  overflow: hidden;
+  border: 3px solid rgba(85, 232, 255, 0.45);
+  box-shadow: 0 24px 60px rgba(16, 11, 43, 0.65);
+}
+
+.hero-banner-frame img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.mascot-floating-card {
+  position: absolute;
+  bottom: -26px;
+  left: -18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px 10px 10px;
+  background: var(--ap-white);
+  color: var(--ap-deep-purple);
+  border-radius: 26px;
+  box-shadow: 0 18px 36px rgba(16, 11, 43, 0.42);
+  border: 3px solid var(--ap-pink);
+  animation: floatMascot 4.5s ease-in-out infinite;
+}
+
+.mascot-floating-card img {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--ap-cyan);
+}
+
+.mascot-floating-card strong {
+  display: block;
+  font-family: var(--ap-font-display);
+  font-size: 1.02rem;
+  color: var(--ap-deep-purple);
+}
+
+.mascot-floating-card span {
+  font-family: var(--ap-font-playful);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ap-royal-purple);
+}
+
+/* ==========================================================================
+   Sections & Cards
+   ========================================================================== */
+
+.section {
+  padding: 72px 0;
+}
+
+.section-white {
+  background: var(--ap-white);
+}
+
+.section-lavender {
+  background: var(--ap-lavender-soft);
+}
+
+.section-dark {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #100B2B 0%, #3a177a 60%, #1c3a8a 100%);
+  color: var(--ap-white);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 740px;
+  margin: 0 auto 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 3.1vw, 2.7rem);
+  color: var(--ap-deep-purple);
+}
+
+.section-dark .section-title {
+  color: var(--ap-white);
+}
+
+.section-subtitle {
+  font-size: 1.08rem;
+  color: var(--ap-ink-muted);
+}
+
+.section-dark .section-subtitle {
+  color: var(--ap-lavender);
+}
+
+/* 3-Card Intro Grid */
+.cards-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.pillar-card {
+  background: var(--ap-lavender-soft);
+  border-radius: var(--ap-radius-lg);
+  padding: 30px 26px;
+  border: 2px solid var(--ap-lavender);
+  box-shadow: var(--ap-shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform var(--ap-transition), box-shadow var(--ap-transition), border-color var(--ap-transition);
+}
+
+.pillar-card:hover {
+  transform: translateY(-7px);
+  box-shadow: var(--ap-shadow-card);
+  border-color: var(--ap-royal-purple);
+}
+
+.pillar-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  font-size: 1.65rem;
+  color: var(--ap-white);
+}
+
+.pillar-icon.pink { background: linear-gradient(135deg, var(--ap-pink), #ff75dc); }
+.pillar-icon.blue { background: linear-gradient(135deg, var(--ap-electric-blue), #5ba6ff); }
+.pillar-icon.purple { background: linear-gradient(135deg, var(--ap-royal-purple), #8c52ff); }
+
+.pillar-card h3 {
+  font-size: 1.38rem;
+  color: var(--ap-deep-purple);
+}
+
+.pillar-card p {
+  color: var(--ap-ink-muted);
+}
+
+/* 4-Card Content Universe */
+.cards-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.universe-card {
+  background: var(--ap-white);
+  border-radius: var(--ap-radius-lg);
+  overflow: hidden;
+  border: 2px solid var(--ap-lavender);
+  box-shadow: var(--ap-shadow-soft);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--ap-transition), box-shadow var(--ap-transition), border-color var(--ap-transition);
+}
+
+.universe-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--ap-shadow-card);
+  border-color: var(--ap-pink);
+}
+
+.universe-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.universe-card-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.universe-card-body h3 {
+  font-size: 1.24rem;
+  color: var(--ap-deep-purple);
+}
+
+.universe-card-body p {
+  font-size: 0.95rem;
+  color: var(--ap-ink-muted);
+}
+
+/* 2-Card Social Family */
+.cards-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.family-card {
+  border-radius: var(--ap-radius-xl);
+  padding: 36px;
+  background: var(--ap-lavender-soft);
+  border: 2px solid var(--ap-lavender);
+  box-shadow: var(--ap-shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  transition: transform var(--ap-transition);
+}
+
+.family-card:hover {
+  transform: translateY(-6px);
+}
+
+.family-card.dark-accent {
+  background: linear-gradient(135deg, #100B2B 0%, #4b1fa8 100%);
+  color: var(--ap-white);
+  border-color: rgba(85, 232, 255, 0.35);
+}
+
+.family-card.dark-accent h3 {
+  color: var(--ap-white);
+}
+
+.family-card.dark-accent p {
+  color: var(--ap-lavender);
+}
+
+.family-card h3 {
+  font-size: 1.55rem;
+  color: var(--ap-deep-purple);
+}
+
+/* Teaser Banner */
+.teaser-box {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ==========================================================================
+   Subpage Hero
+   ========================================================================== */
+
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #100B2B 0%, #4b1fa8 55%, #1d57c9 100%);
+  color: var(--ap-white);
+  padding: 64px 0;
+  text-align: center;
+}
+
+.page-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.page-hero h1 {
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+  color: var(--ap-white);
+}
+
+.page-hero p {
+  font-size: 1.12rem;
+  color: var(--ap-lavender);
+}
+
+/* ==========================================================================
+   Instagram Page
+   ========================================================================== */
+
+.ig-profile-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 32px;
+  background: var(--ap-white);
+  border-radius: var(--ap-radius-xl);
+  border: 2px solid var(--ap-lavender);
+  box-shadow: var(--ap-shadow-card);
+  margin-bottom: 44px;
+}
+
+.ig-identity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.ig-avatar-ring {
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #feda75, #fa7e1e, #F04CCB, #6429D9, #2589FF);
+}
+
+.ig-avatar-ring img {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--ap-white);
+}
+
+.ig-handle {
+  font-family: var(--ap-font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ap-deep-purple);
+}
+
+.ig-meta {
+  color: var(--ap-ink-muted);
+  font-weight: 700;
+}
+
+.reels-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.reel-card {
+  position: relative;
+  border-radius: var(--ap-radius-lg);
+  overflow: hidden;
+  background: var(--ap-deep-purple);
+  box-shadow: var(--ap-shadow-card);
+  transition: transform var(--ap-transition), box-shadow var(--ap-transition);
+}
+
+.reel-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 48px rgba(16, 11, 43, 0.25);
+}
+
+.reel-thumb {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.reel-card:hover .reel-thumb {
+  transform: scale(1.05);
+}
+
+.reel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16, 11, 43, 0.92) 0%, rgba(16, 11, 43, 0.12) 55%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px;
+  color: var(--ap-white);
+}
+
+.reel-play-badge {
+  align-self: flex-end;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(16, 11, 43, 0.72);
+  border: 2px solid var(--ap-cyan);
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  color: var(--ap-white);
+}
+
+.reel-caption h3 {
+  font-size: 1.18rem;
+  margin-bottom: 4px;
+}
+
+.reel-caption span {
+  font-family: var(--ap-font-playful);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ap-cyan);
+}
+
+/* ==========================================================================
+   YouTube Page
+   ========================================================================== */
+
+.yt-showcase-list {
+  display: grid;
+  gap: 32px;
+}
+
+.yt-feature-row {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: center;
+  background: var(--ap-white);
+  border-radius: var(--ap-radius-xl);
+  padding: 28px;
+  border: 2px solid var(--ap-lavender);
+  box-shadow: var(--ap-shadow-card);
+  transition: transform var(--ap-transition);
+}
+
+.yt-feature-row:hover {
+  transform: translateY(-5px);
+}
+
+.yt-thumb-wrap {
+  position: relative;
+  border-radius: var(--ap-radius-lg);
+  overflow: hidden;
+}
+
+.yt-thumb-wrap img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.yt-play-pill {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #ff1e42;
+  color: var(--ap-white);
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  box-shadow: 0 10px 24px rgba(255, 30, 66, 0.45);
+}
+
+.yt-feature-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.yt-feature-body h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+  color: var(--ap-deep-purple);
+}
+
+.yt-feature-body p {
+  font-size: 1.04rem;
+  color: var(--ap-ink-muted);
+}
+
+.yt-cta-banner {
+  margin-top: 48px;
+  padding: 42px;
+  border-radius: var(--ap-radius-xl);
+  background: linear-gradient(135deg, var(--ap-deep-purple) 0%, var(--ap-royal-purple) 55%, var(--ap-electric-blue) 100%);
+  color: var(--ap-white);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: var(--ap-shadow-card);
+}
+
+.yt-cta-banner h2 {
+  font-size: clamp(1.7rem, 2.6vw, 2.3rem);
+  margin-bottom: 6px;
+}
+
+.yt-cta-banner p {
+  color: var(--ap-lavender);
+}
+
+/* ==========================================================================
+   Digital Products – Mystery Coming Soon Page
+   ========================================================================== */
+
+.mystery-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.mystery-card {
+  background: var(--ap-white);
+  border-radius: var(--ap-radius-xl);
+  padding: 20px;
+  border: 2px solid var(--ap-lavender);
+  box-shadow: var(--ap-shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  transition: transform var(--ap-transition), border-color var(--ap-transition);
+}
+
+.mystery-card:hover {
+  transform: translateY(-8px) rotate(-0.6deg);
+  border-color: var(--ap-cyan);
+}
+
+.mystery-img-wrap {
+  width: 100%;
+  border-radius: var(--ap-radius-lg);
+  overflow: hidden;
+  background: var(--ap-lavender-soft);
+}
+
+.mystery-img-wrap img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.mystery-announcement {
+  margin-top: 48px;
+  padding: 44px 32px;
+  border-radius: var(--ap-radius-xl);
+  background: var(--ap-white);
+  border: 2.5px solid var(--ap-lavender);
+  text-align: center;
+  box-shadow: var(--ap-shadow-card);
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mystery-announcement h2 {
+  font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+  color: var(--ap-deep-purple);
+  margin-bottom: 12px;
+}
+
+.mystery-announcement p {
+  font-size: 1.08rem;
+  color: var(--ap-ink-muted);
+}
+
+.final-chapter-banner {
+  margin-top: 32px;
+  padding: 42px 32px;
+  border-radius: var(--ap-radius-xl);
+  background: linear-gradient(135deg, var(--ap-deep-purple) 0%, var(--ap-royal-purple) 55%, var(--ap-electric-blue) 100%);
+  color: var(--ap-white);
+  text-align: center;
+  box-shadow: var(--ap-shadow-card);
+  border: 2px solid rgba(85, 232, 255, 0.4);
+}
+
+.final-chapter-banner h2 {
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+  letter-spacing: 0.03em;
+  color: var(--ap-cyan);
+  margin-bottom: 10px;
+}
+
+.final-chapter-banner p {
+  font-size: 1.1rem;
+  color: var(--ap-white);
+}
+
+/* ==========================================================================
+   Contact Page
+   ========================================================================== */
+
+.contact-card-main {
+  background: var(--ap-white);
+  border-radius: var(--ap-radius-xl);
+  padding: 44px 40px;
+  border: 2px solid var(--ap-lavender);
+  box-shadow: var(--ap-shadow-card);
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.email-display-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  border-radius: var(--ap-radius-md);
+  background: var(--ap-lavender-soft);
+  border: 2px dashed var(--ap-royal-purple);
+  font-family: var(--ap-font-display);
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: var(--ap-deep-purple);
+  word-break: break-all;
+}
+
+.enquiry-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.enquiry-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: var(--ap-radius-md);
+  background: var(--ap-lavender-soft);
+  font-family: var(--ap-font-playful);
+  font-weight: 700;
+  color: var(--ap-deep-purple);
+}
+
+.enquiry-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Global Footer
+   ========================================================================== */
+
+.site-footer {
+  margin-top: auto;
+  background: var(--ap-deep-purple);
+  color: var(--ap-lavender);
+  padding: 54px 0 32px;
+  border-top: 3px solid rgba(85, 232, 255, 0.28);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 36px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(233, 221, 255, 0.16);
+}
+
+.footer-brand p {
+  margin-top: 12px;
+  max-width: 340px;
+  font-size: 0.96rem;
+  color: var(--ap-lavender);
+}
+
+.footer-col h4 {
+  font-size: 1.12rem;
+  color: var(--ap-cyan);
+  margin-bottom: 14px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: var(--ap-white);
+  font-weight: 600;
+  transition: color var(--ap-transition), transform var(--ap-transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-links a:hover {
+  color: var(--ap-pink);
+  transform: translateX(4px);
+}
+
+.footer-bottom {
+  padding-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.92rem;
+  color: var(--ap-lavender);
+}
+
+/* ==========================================================================
+   Scroll Reveal
+   ========================================================================== */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1040px) {
+  .cards-grid-4,
+  .mystery-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .reels-grid-3,
+  .cards-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 880px) {
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: 80px;
+    left: 16px;
+    right: 16px;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 16px;
+    border-radius: var(--ap-radius-lg);
+    background: #1a1042;
+    border: 2px solid rgba(85, 232, 255, 0.25);
+    box-shadow: 0 24px 48px rgba(16, 11, 43, 0.65);
+    display: none;
+  }
+
+  .main-nav.is-open {
+    display: flex;
+  }
+
+  .nav-explore-cta {
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  .hero-grid,
+  .yt-feature-row,
+  .contact-card-main,
+  .footer-grid,
+  .cards-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .mascot-floating-card {
+    position: static;
+    align-self: flex-start;
+    margin-top: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards-grid-4,
+  .mystery-grid-4,
+  .reels-grid-3,
+  .cards-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-universe {
+    padding: 48px 0 60px;
+  }
+
+  .section {
+    padding: 52px 0;
+  }
+
+  .contact-card-main {
+    padding: 24px;
+  }
+}
+</style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../home/Home.html" class="brand-logo" data-page-link>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrALuZSxY2OruSqUvGTqSgOFKw0WhM4YSCcV0435XH1KUmrjoCoiciW-dOovqKjAvwJHkQc87d0V4FBN9EdYjnAAeZQgDf8HPKhd-jQIbA8sU9jv4MZB7ibJglHPu_BuZlJvpKdTf3nbFEXOC8Zhkr3-gyfrDYi2I-930K1jEFWoqoTtTzaBovcE4zB7iUSWuL6iI_PkBZQrgkzrL4bW-_f6fWsy7NBY061iqfQ5FNw5OUKKGHaOxrLI" alt="AjeebPixels Official Logo" class="brand-avatar" data-stitch-original-src="aa76349b11398249===../../uploads/ajeebpixels_logo-84aa0e.jpg">
+          <span class="brand-wordmark">Ajeeb<span class="accent-cyan">Pixels</span><span class="accent-pink">✦</span></span>
+        </a>
+        <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false" data-menu-toggle>☰</button>
+        <nav class="main-nav" aria-label="Main navigation" data-main-nav>
+          <a href="../home/Home.html" class="nav-link active" data-page-link>Home</a>
+          <a href="../instagram/Instagram.html" class="nav-link" data-page-link>Instagram</a>
+          <a href="../youtube/YouTube.html" class="nav-link" data-page-link>YouTube</a>
+          <a href="../digital-products/DigitalProducts.html" class="nav-link" data-page-link>Digital Products</a>
+          <a href="../contact/Contact.html" class="nav-link" data-page-link>Contact</a>
+          <a href="../youtube/YouTube.html" class="nav-explore-cta" data-page-link>EXPLORE NOW ✦</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-universe">
+        <div class="pixel-canvas" data-pixel-universe aria-hidden="true"></div>
+        <div class="hero-perspective-grid" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="badge-pill badge-glow-dark">✦ WEIRD. WONDERFUL. PIXEL-PERFECT.</span>
+            <h1 class="hero-title">Welcome to the Wonderful World of AjeebPixels!</h1>
+            <p class="hero-desc">A colourful universe of cute 3D animations, nursery rhymes, funny cartoon stories and playful learning adventures!</p>
+            <div class="hero-actions">
+              <a href="#content-universe" class="btn btn-pink">EXPLORE OUR WORLD ✦</a>
+              <a href="../digital-products/DigitalProducts.html" class="btn btn-cyan" data-page-link>DISCOVER WHAT&#39;S COMING</a>
+            </div>
+          </div>
+
+          <div class="hero-visual-stack">
+            <div class="hero-banner-frame">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrZWTqIL3FNldZxwoG1YO9TsJIAgB49iTOocNtSx4StpFeSJsFGHS_-7Xni8YJWaa88m26AXthgSZhLA-_drtMUNogm97gWF5CWjo10PDKo8rGnUdQBswCYfXdPY6jh4zkdY4sfbFhskD7bvLJzpVRxPxGhqdqzxKxhnthcQbV5sSQj-W1L_BBDUFyKK5N19wRk7JeWJY0pq9lzQzutHRnQ_dw9VNH9s8sQyJM5ThObPU6PV30-TJQkg" alt="Official AjeebPixels Pixel Universe Banner" data-stitch-original-src="e206d50a4b17411e===../../uploads/ajeebpixels_youtube_banner-d45b4d.png">
+            </div>
+            <div class="mascot-floating-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrALuZSxY2OruSqUvGTqSgOFKw0WhM4YSCcV0435XH1KUmrjoCoiciW-dOovqKjAvwJHkQc87d0V4FBN9EdYjnAAeZQgDf8HPKhd-jQIbA8sU9jv4MZB7ibJglHPu_BuZlJvpKdTf3nbFEXOC8Zhkr3-gyfrDYi2I-930K1jEFWoqoTtTzaBovcE4zB7iUSWuL6iI_PkBZQrgkzrL4bW-_f6fWsy7NBY061iqfQ5FNw5OUKKGHaOxrLI" alt="Original AjeebPixels Mascot" data-stitch-original-src="aa76349b11398249===../../uploads/ajeebpixels_logo-84aa0e.jpg">
+              <div>
+                <strong>AjeebPixels Mascot</strong>
+                <span>Little Stories. Big Smiles. ✦</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="badge-pill badge-coming-soon">Imagination Unboxed</span>
+            <h2 class="section-title">More Than Just Videos. A World of Imagination!</h2>
+            <p class="section-subtitle">From catchy nursery rhymes to funny cartoon adventures, from playful learning to adorable animated characters, AjeebPixels brings imagination to life through colourful digital experiences.</p>
+          </div>
+
+          <div class="cards-grid-3">
+            <article class="pillar-card reveal">
+              <div class="pillar-icon pink">▶</div>
+              <h3>Watch &amp; Enjoy</h3>
+              <p>Joyful 3D animated stories, funny Desi moments, and colourful worlds made for babies, toddlers, and curious kids.</p>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-icon blue">★</div>
+              <h3>Learn &amp; Explore</h3>
+              <p>Meaningful screen time that turns counting, science mysteries, and everyday life lessons into playful discovery.</p>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-icon purple">✦</div>
+              <h3>Imagine &amp; Create</h3>
+              <p>Adorable characters and boundless childhood creativity — with exciting digital surprises growing behind the pixels.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="content-universe" class="section section-lavender">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="badge-pill badge-coming-soon">Our Content Universe</span>
+            <h2 class="section-title">There&#39;s Something for Every Little Imagination!</h2>
+            <p class="section-subtitle">Every corner of AjeebPixels is crafted to help kids learn, laugh, and grow with every video.</p>
+          </div>
+
+          <div class="cards-grid-4">
+            <article class="universe-card reveal">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7aWNeQ5Z1F6GYojmaOFMqx5HSA8Jgpw_8EGjZFC7L4WxnbFPspeNGwjBlnWL9DBRQYUkG6UZWIQoscC5mLFoClvz4nosS_er59eQHRwFtUVwLeoUk3sBlao2Sn_pgcFrmC-krNW0pv-hWQqoqKz2vZD-jozk4fjMiH18zkHOZWEWSipEnC1LoAP8zgH_z2NnN7BfZprbxrgkHdaBdznFWOC-TF5nQk9Je2jnS5pgZqLwqIG4kal7P2Ow" alt="Nursery Rhymes and Kids Songs 3D illustration" data-stitch-original-src="113b92a286c582f2===../../images/yt_nursery_rhymes.jpg">
+              <div class="universe-card-body">
+                <h3>Nursery Rhymes &amp; Kids&#39; Songs</h3>
+                <p>Cute 3D animals, catchy English and Hindi rhymes and joyful sing-alongs.</p>
+              </div>
+            </article>
+
+            <article class="universe-card reveal">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDw8nYsM8LIoaL7IcKMpA8p5N59-YN109Xw82P8tUnfbXxPLJjTZWPSHevvZ_e1DHOTISDt5RxoV0SWEm8htbb_qrJ7GsbA2s8Qr5b78Aecu7cipSxDFDlkQSlZeAkrnK2l6mov90j4mz7NCysJ5v6pX0dmMsjpHhEc9QEeu_WCbMNWf2cYSBvdaD5Ncyrm9tU90jAtjkB-BV4lnDEGVSrMEUTiszzZ6h3Z0eNPHMk27WcPYPg-Qi4" alt="Fun Learning 3D illustration" data-stitch-original-src="b10e69e73637c968===../../images/yt_fun_learning.jpg">
+              <div class="universe-card-body">
+                <h3>Fun Learning</h3>
+                <p>Counting, money, traffic rules, computer basics and simple science mysteries.</p>
+              </div>
+            </article>
+
+            <article class="universe-card reveal">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz3uBnJzdor3a7kE-ZZhgmzMZYGARy83frIWlpwRq4wVbVrg30lyGW464AQ2cta5ieX0f31BxXoB8qXH2QhDquSU-9mGOaRfEUDXnjoGheR-WiH9OCShEu0Lo2tBYK0kYDakLUV-6TbiJgzfjAHoj5aCSZge3-uT_KvRC6ZChiHTYwq3DuMjZwp2hKda0Kk-8LpUpEshYkwmdqOc907oOeTJTn4RSv2sCnC5TPJskFABwtL_IL82JXyCDz" alt="Funny Cartoon Stories 3D illustration" data-stitch-original-src="82c6cc781850434a===../../images/yt_cartoon_stories.jpg">
+              <div class="universe-card-body">
+                <h3>Funny Cartoon Stories</h3>
+                <p>Funny village adventures, school memories, childhood mischief and adorable characters.</p>
+              </div>
+            </article>
+
+            <article class="universe-card reveal">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaTJj9X1fbEdN_Q5ilUUOaSBOlNB1q3cSTY5xM1HJS31hZtQh43sNI6v8WeT98Mjppm_8ZjJO4imPAiPeyfdT9efqGpBvABHcyvljI_ZXM5Lr_enRfTr1RJPpXEpEPI3o2TKzuOLVV1qNfJOnpQolqhnVnl5KLSRHh095ny24AlfSXWv54z5JRulVhLqUApOnWpvmX3k7JGPuZpE05LhOem3NuxMjj5xzUIzb4w0zMI637me2kR0f44ZIN" alt="Cute Animals and Adventures 3D illustration" data-stitch-original-src="fe99c755862cf547===../../images/mission_characters.jpg">
+              <div class="universe-card-body">
+                <h3>Cute Animals &amp; Adventures</h3>
+                <p>Talking animals, magical adventures and wholesome animated moments.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="badge-pill badge-coming-soon">Social Media</span>
+            <h2 class="section-title">Join the AjeebPixels Family!</h2>
+            <p class="section-subtitle">Little Stories. Big Smiles. Endless Imagination — follow our adventures across your favourite platforms.</p>
+          </div>
+
+          <div class="cards-grid-2">
+            <div class="family-card reveal">
+              <span class="badge-pill badge-coming-soon">@ajeebpixels</span>
+              <h3>Instagram – Follow the fun!</h3>
+              <p>Catch adorable mini reels, funny Desi moments, cute characters, and magical little stories every week.</p>
+              <a href="../instagram/Instagram.html" class="btn btn-pink" data-page-link>Visit Instagram Page →</a>
+            </div>
+
+            <div class="family-card dark-accent reveal">
+              <span class="badge-pill badge-glow-dark">3D Animated Channel</span>
+              <h3>YouTube – Watch, sing, learn and laugh!</h3>
+              <p>Dive into full-length nursery rhymes, playful learning videos, and hilarious 3D cartoon adventures.</p>
+              <a href="../youtube/YouTube.html" class="btn btn-cyan" data-page-link>Visit YouTube Page →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark">
+        <div class="pixel-canvas" data-pixel-universe aria-hidden="true"></div>
+        <div class="container">
+          <div class="teaser-box reveal">
+            <span class="badge-pill badge-glow-dark">✦ Mystery Teaser</span>
+            <h2 class="section-title">Something BIG Is Coming!</h2>
+            <p class="section-subtitle">Our little universe is growing, and exciting new surprises are on their way!</p>
+            <a href="../digital-products/DigitalProducts.html" class="btn btn-pink" data-page-link>DISCOVER WHAT&#39;S NEXT ✦</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="../home/Home.html" class="brand-logo" data-page-link>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrALuZSxY2OruSqUvGTqSgOFKw0WhM4YSCcV0435XH1KUmrjoCoiciW-dOovqKjAvwJHkQc87d0V4FBN9EdYjnAAeZQgDf8HPKhd-jQIbA8sU9jv4MZB7ibJglHPu_BuZlJvpKdTf3nbFEXOC8Zhkr3-gyfrDYi2I-930K1jEFWoqoTtTzaBovcE4zB7iUSWuL6iI_PkBZQrgkzrL4bW-_f6fWsy7NBY061iqfQ5FNw5OUKKGHaOxrLI" alt="AjeebPixels Mascot" class="brand-avatar" data-stitch-original-src="aa76349b11398249===../../uploads/ajeebpixels_logo-84aa0e.jpg">
+              <span class="brand-wordmark">Ajeeb<span class="accent-cyan">Pixels</span><span class="accent-pink">✦</span></span>
+            </a>
+            <p>WEIRD. WONDERFUL. PIXEL-PERFECT. Little Stories. Big Smiles. Endless Imagination.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Explore Pages</h4>
+            <ul class="footer-links">
+              <li><a href="../home/Home.html" data-page-link>Home</a></li>
+              <li><a href="../instagram/Instagram.html" data-page-link>Instagram</a></li>
+              <li><a href="../youtube/YouTube.html" data-page-link>YouTube</a></li>
+              <li><a href="../digital-products/DigitalProducts.html" data-page-link>Digital Products</a></li>
+              <li><a href="../contact/Contact.html" data-page-link>Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <ul class="footer-links">
+              <li><a href="https://www.instagram.com/ajeebpixels/" target="_blank" rel="noopener noreferrer">✦ Instagram (@ajeebpixels)</a></li>
+              <li><a href="../youtube/YouTube.html" data-page-link>▶ YouTube Channel</a></li>
+              <li><a href="mailto:ajeebpixels.official@gmail.com">✉ ajeebpixels.official@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 AjeebPixels. All rights reserved.</span>
+          <span>✦ Built with colourful pixels &amp; childhood magic</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script data-stitch-original-src="2c07577818935b8b===../../js/main.js">/* ==========================================================================
+   AjeebPixels — Vanilla JS Interactions, Pixel Universe & Smooth Transitions
+   ========================================================================== */
+
+(function () {
+  // 1. Mobile navigation drawer toggle
+  const menuBtn = document.querySelector('[data-menu-toggle]');
+  const mainNav = document.querySelector('[data-main-nav]');
+
+  if (menuBtn && mainNav) {
+    menuBtn.addEventListener('click', function () {
+      const isOpen = mainNav.classList.toggle('is-open');
+      menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      menuBtn.textContent = isOpen ? '✕' : '☰';
+    });
+  }
+
+  // 2. Smooth page transition on internal navigation links
+  const internalLinks = document.querySelectorAll('a[data-page-link]');
+  internalLinks.forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      const href = link.getAttribute('href');
+      if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('http')) {
+        return;
+      }
+      event.preventDefault();
+      document.body.classList.add('is-leaving');
+      window.setTimeout(function () {
+        window.location.href = href;
+      }, 220);
+    });
+  });
+
+  // 3. Populate animated pixel universe & twinkling stars
+  const pixelCanvases = document.querySelectorAll('[data-pixel-universe]');
+  const palette = ['#ff479c', '#18e0ff', '#2f54ff', '#ffd166', '#d8b4ff'];
+
+  pixelCanvases.forEach(function (canvas) {
+    for (let i = 0; i < 18; i++) {
+      const px = document.createElement('span');
+      px.className = 'floating-pixel';
+      const size = 10 + (i % 4) * 6;
+      px.style.width = size + 'px';
+      px.style.height = size + 'px';
+      px.style.left = ((i * 19 + 5) % 94) + '%';
+      px.style.top = ((i * 23 + 8) % 86) + '%';
+      px.style.backgroundColor = palette[i % palette.length];
+      px.style.setProperty('--dur', (5 + (i % 5)) + 's');
+      px.style.animationDelay = ((i % 6) * 0.4) + 's';
+      canvas.appendChild(px);
+    }
+
+    for (let j = 0; j < 14; j++) {
+      const star = document.createElement('span');
+      star.className = 'floating-star';
+      star.textContent = j % 2 === 0 ? '✦' : '★';
+      star.style.fontSize = (12 + (j % 3) * 6) + 'px';
+      star.style.left = ((j * 29 + 11) % 92) + '%';
+      star.style.top = ((j * 17 + 12) % 84) + '%';
+      star.style.color = j % 3 === 0 ? '#18e0ff' : j % 3 === 1 ? '#ff479c' : '#ffffff';
+      star.style.setProperty('--dur', (3 + (j % 4)) + 's');
+      star.style.animationDelay = ((j % 5) * 0.35) + 's';
+      canvas.appendChild(star);
+    }
+  });
+
+  // 4. Scroll reveal for cards & sections
+  const revealItems = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealItems.forEach(function (el) {
+      observer.observe(el);
+    });
+  } else {
+    revealItems.forEach(function (el) {
+      el.classList.add('is-visible');
+    });
+  }
+})();
+</script>
+
+
+</body></html>
