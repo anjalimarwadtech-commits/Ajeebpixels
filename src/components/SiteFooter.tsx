@@ -67,13 +67,14 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
                 </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('youtube')}
-                  className="inline-flex cursor-pointer items-center gap-2 font-semibold text-white transition-all duration-300 hover:translate-x-1 hover:text-[#F04CCB]"
+                <a
+                  href={BRAND_ASSETS.youtubeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 font-semibold text-white transition-all duration-300 hover:translate-x-1 hover:text-[#F04CCB]"
                 >
                   ▶ YouTube Channel
-                </button>
+                </a>
               </li>
               <li>
                 <a

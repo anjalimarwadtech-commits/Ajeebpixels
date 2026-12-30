@@ -99,6 +99,7 @@ export function InstagramPage() {
                     src={reel.image}
                     alt={reel.alt}
                     fallbackLabel={reel.title}
+                    priority
                     className="aspect-[3/4] w-full object-cover transition-transform duration-[450ms] ease-out group-hover:scale-105"
                   />
                   <div className="ap-reel-overlay absolute inset-0 flex flex-col justify-between p-[18px] text-white">
@@ -136,6 +137,7 @@ export function InstagramPage() {
                 src={selectedReel.image}
                 alt={selectedReel.alt}
                 fallbackLabel={selectedReel.title}
+                priority
                 className="h-full w-full object-cover object-center"
               />
               <div className="ap-reel-overlay absolute inset-0" />

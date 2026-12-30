@@ -39,12 +39,12 @@ export function SafeImage({
     <img
       src={src}
       alt={alt}
-      loading={priority ? 'eager' : 'lazy'}
+      loading="eager"
       decoding="async"
       fetchPriority={priority ? 'high' : undefined}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
-      className={className}
+      className={`bg-[#E9DDFF]/45 ${className}`}
     />
   );
 }

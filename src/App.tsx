@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import type { PageId } from './data/ajeebPixelsData';
+import { ALL_IMAGE_ASSETS, type PageId } from './data/ajeebPixelsData';
 import { SiteHeader } from './components/SiteHeader';
 import { SiteFooter } from './components/SiteFooter';
 import { HomePage } from './pages/HomePage';
@@ -48,6 +48,38 @@ export default function App() {
     };
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  useEffect(() => {
+    const preloaded: HTMLImageElement[] = [];
+    const warmCache = () => {
+      for (const src of ALL_IMAGE_ASSETS) {
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = src;
+        preloaded.push(img);
+      }
+    };
+
+    const win = window as Window & {
+      requestIdleCallback?: (
+        callback: () => void,
+        options?: { timeout: number }
+      ) => number;
+      cancelIdleCallback?: (handle: number) => void;
+    };
+
+    if (typeof win.requestIdleCallback === 'function') {
+      const idleId = win.requestIdleCallback(warmCache, { timeout: 400 });
+      return () => {
+        win.cancelIdleCallback?.(idleId);
+      };
+    }
+
+    const timeoutId = window.setTimeout(warmCache, 250);
+    return () => {
+      window.clearTimeout(timeoutId);
+    };
   }, []);
 
   const handleNavigate = useCallback((page: PageId) => {

@@ -56,6 +56,7 @@ export const BRAND_ASSETS = {
   logo: '/assets/images/ajeebpixels_logo.webp',
   heroBanner: '/assets/images/screen_0c158097.webp',
   instagramUrl: 'https://www.instagram.com/ajeebpixels/',
+  youtubeUrl: 'https://youtube.com/@ajeebpixels?si=1_dhE8mX0ZlRSsWC',
   email: 'ajeebpixels.official@gmail.com',
 };
 
@@ -254,3 +255,15 @@ export const ENQUIRY_ITEMS: EnquiryItem[] = [
   { label: 'Partnerships', dotColor: '#6429D9' },
   { label: 'General enquiries', dotColor: '#FF9F43' },
 ];
+
+export const ALL_IMAGE_ASSETS: string[] = Array.from(
+  new Set([
+    BRAND_ASSETS.logo,
+    BRAND_ASSETS.heroBanner,
+    ...CONTENT_UNIVERSE_ITEMS.map((item) => item.image),
+    ...INSTAGRAM_REELS.map((item) => item.image),
+    ...YOUTUBE_SERIES.map((item) => item.image),
+    ...MYSTERY_BOXES.map((item) => item.image),
+  ])
+);
+

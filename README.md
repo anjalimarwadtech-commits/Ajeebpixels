@@ -94,6 +94,7 @@ npm run preview
 ## Links & Contact
 
 - **Instagram:** [@ajeebpixels](https://www.instagram.com/ajeebpixels/)
+- **YouTube:** [@ajeebpixels](https://youtube.com/@ajeebpixels?si=1_dhE8mX0ZlRSsWC)
 - **Email:** `ajeebpixels.official@gmail.com`
 
 ---
