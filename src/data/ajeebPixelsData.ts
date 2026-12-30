@@ -53,8 +53,8 @@ export interface EnquiryItem {
 }
 
 export const BRAND_ASSETS = {
-  logo: '/assets/aistudio/ajeebpixels_logo_84aa0eb7.jpg',
-  heroBanner: '/assets/aistudio/screen_0c158097.jpeg',
+  logo: '/assets/images/ajeebpixels_logo.webp',
+  heroBanner: '/assets/images/screen_0c158097.webp',
   instagramUrl: 'https://www.instagram.com/ajeebpixels/',
   email: 'ajeebpixels.official@gmail.com',
 };
@@ -73,7 +73,7 @@ export const CONTENT_UNIVERSE_ITEMS: UniverseItem[] = [
     title: "Nursery Rhymes & Kids' Songs",
     description:
       'Cute 3D animals, catchy English and Hindi rhymes and joyful sing-alongs.',
-    image: '/assets/aistudio/screen_edb827da.jpeg',
+    image: '/assets/images/screen_edb827da.webp',
     alt: 'Nursery Rhymes and Kids Songs 3D illustration',
     targetPage: 'youtube',
   },
@@ -82,7 +82,7 @@ export const CONTENT_UNIVERSE_ITEMS: UniverseItem[] = [
     title: 'Fun Learning',
     description:
       'Counting, money, traffic rules, computer basics and simple science mysteries.',
-    image: '/assets/aistudio/screen_9dfb6623.jpeg',
+    image: '/assets/images/screen_9dfb6623.webp',
     alt: 'Fun Learning 3D illustration',
     targetPage: 'youtube',
   },
@@ -91,7 +91,7 @@ export const CONTENT_UNIVERSE_ITEMS: UniverseItem[] = [
     title: 'Funny Cartoon Stories',
     description:
       'Funny village adventures, school memories, childhood mischief and adorable characters.',
-    image: '/assets/aistudio/screen_0c158097.jpeg',
+    image: '/assets/images/screen_0c158097.webp',
     alt: 'Funny Cartoon Stories 3D illustration',
     targetPage: 'youtube',
   },
@@ -100,7 +100,7 @@ export const CONTENT_UNIVERSE_ITEMS: UniverseItem[] = [
     title: 'Cute Animals & Adventures',
     description:
       'Talking animals, magical adventures and wholesome animated moments.',
-    image: '/assets/aistudio/screen_c05a2aa7.jpeg',
+    image: '/assets/images/screen_c05a2aa7.webp',
     alt: 'Cute Animals and Adventures 3D illustration',
     targetPage: 'instagram',
   },
@@ -111,7 +111,7 @@ export const INSTAGRAM_REELS: ReelItem[] = [
     id: 'reel-village-comedy',
     title: 'Funny Village Comedy',
     category: 'Desi Moments',
-    image: '/assets/aistudio/screen_7fe97a70.jpeg',
+    image: '/assets/images/screen_7fe97a70.webp',
     alt: 'Funny village comedy 3D reel',
     summary:
       'Warm village humour, chai-time giggles, and expressive 3D cartoon timing packed into bite-sized reels.',
@@ -120,7 +120,7 @@ export const INSTAGRAM_REELS: ReelItem[] = [
     id: 'reel-cartoon-kids',
     title: 'Cute Cartoon Kids',
     category: 'Playful Adventures',
-    image: '/assets/aistudio/screen_7fa26eee.jpeg',
+    image: '/assets/images/screen_7fa26eee.webp',
     alt: 'Cute cartoon kids 3D reel',
     summary:
       'Rainy-day dances, colourful outfits, and cheerful little characters celebrating everyday childhood joy.',
@@ -129,7 +129,7 @@ export const INSTAGRAM_REELS: ReelItem[] = [
     id: 'reel-school-memories',
     title: 'School & Childhood Memories',
     category: 'Nostalgic Smiles',
-    image: '/assets/aistudio/screen_e5d30579.jpeg',
+    image: '/assets/images/screen_e5d30579.webp',
     alt: 'School and childhood memories 3D reel',
     summary:
       'Tiffin-box surprises, classroom daydreams, and relatable moments that make both kids and parents smile.',
@@ -138,7 +138,7 @@ export const INSTAGRAM_REELS: ReelItem[] = [
     id: 'reel-nursery-rhymes',
     title: 'Nursery Rhymes',
     category: 'Musical Giggles',
-    image: '/assets/aistudio/screen_c15862e1.jpeg',
+    image: '/assets/images/screen_c15862e1.webp',
     alt: 'Nursery rhymes and mischief 3D reel',
     summary:
       'Playful rhythmic loops, sneaky ladoo mischief, and bouncy songs little viewers replay on repeat.',
@@ -147,7 +147,7 @@ export const INSTAGRAM_REELS: ReelItem[] = [
     id: 'reel-cute-animals',
     title: 'Cute Animals',
     category: 'Adorable Friends',
-    image: '/assets/aistudio/screen_7cd829a4.jpeg',
+    image: '/assets/images/screen_7cd829a4.webp',
     alt: 'Cute animals 3D reel',
     summary:
       'Fluffy buddies, talking creatures, and heartwarming mini stories bursting with colour and kindness.',
@@ -156,7 +156,7 @@ export const INSTAGRAM_REELS: ReelItem[] = [
     id: 'reel-family-stories',
     title: 'Heartwarming Family Stories',
     category: 'Magical Moments',
-    image: '/assets/aistudio/screen_9ad1784a.jpeg',
+    image: '/assets/images/screen_9ad1784a.webp',
     alt: 'Heartwarming family stories 3D reel',
     summary:
       'Gentle bedtime skies, twinkling stars, and cozy family moments crafted to end the day with a smile.',
@@ -170,7 +170,7 @@ export const YOUTUBE_SERIES: YouTubeSeriesItem[] = [
     title: "Nursery Rhymes & Kids' Songs",
     description:
       "Sing along, dance and have fun with adorable 3D characters, cute animals and catchy English and Hindi nursery rhymes!",
-    image: '/assets/aistudio/screen_edb827da.jpeg',
+    image: '/assets/images/screen_edb827da.webp',
     alt: 'Colourful woodland animals, bear, fox, bunny, hedgehog and owl singing under a smiling sun',
     highlights: [
       'Catchy English & Hindi sing-along rhymes',
@@ -184,7 +184,7 @@ export const YOUTUBE_SERIES: YouTubeSeriesItem[] = [
     title: 'Fun Learning Videos',
     description:
       'Learning becomes an adventure with counting, money, traffic rules, computer basics and simple science mysteries!',
-    image: '/assets/aistudio/screen_9dfb6623.jpeg',
+    image: '/assets/images/screen_9dfb6623.webp',
     alt: 'Space classroom cosmic learning adventure with pixel robot teacher, kids, numbers and planets',
     highlights: [
       'Counting, everyday money & traffic rules',
@@ -198,7 +198,7 @@ export const YOUTUBE_SERIES: YouTubeSeriesItem[] = [
     title: 'Funny Cartoon Stories & Shorts',
     description:
       'Enjoy funny village adventures, school mischief, cute characters and heartwarming childhood moments!',
-    image: '/assets/aistudio/screen_0c158097.jpeg',
+    image: '/assets/images/screen_0c158097.webp',
     alt: 'Cute 3D cartoon children riding a glowing cyan pixel dragon over a colourful village with kites',
     highlights: [
       'Hilarious village adventures & Desi charm',
@@ -211,7 +211,7 @@ export const YOUTUBE_SERIES: YouTubeSeriesItem[] = [
 export const MYSTERY_BOXES: MysteryBoxItem[] = [
   {
     id: 'mystery-purple',
-    image: '/assets/aistudio/screen_7e19a398.jpeg',
+    image: '/assets/images/screen_7e19a398.webp',
     alt: 'Glowing purple and cyan mystery gift box',
     clueTitle: 'Vault Box 01 — Wrapped in Pixel Dust',
     clueText:
@@ -220,7 +220,7 @@ export const MYSTERY_BOXES: MysteryBoxItem[] = [
   },
   {
     id: 'mystery-stars',
-    image: '/assets/aistudio/screen_bad4ba76.jpeg',
+    image: '/assets/images/screen_bad4ba76.webp',
     alt: 'Sparkling pastel treasure chest with starlight',
     clueTitle: 'Vault Box 02 — Full of Starlight',
     clueText:
@@ -229,7 +229,7 @@ export const MYSTERY_BOXES: MysteryBoxItem[] = [
   },
   {
     id: 'mystery-portal',
-    image: '/assets/aistudio/screen_4e758f19.jpeg',
+    image: '/assets/images/screen_4e758f19.webp',
     alt: 'Magical floating crystal gift capsule',
     clueTitle: 'Vault Box 03 — Floating Secret Capsule',
     clueText:
@@ -238,7 +238,7 @@ export const MYSTERY_BOXES: MysteryBoxItem[] = [
   },
   {
     id: 'mystery-wand',
-    image: '/assets/aistudio/screen_b795f0bc.jpeg',
+    image: '/assets/images/screen_b795f0bc.webp',
     alt: 'Magical gift parcel with glowing star wand',
     clueTitle: 'Vault Box 04 — A Dash of Wand Magic',
     clueText:

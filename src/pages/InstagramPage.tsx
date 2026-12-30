@@ -49,6 +49,7 @@ export function InstagramPage() {
                   <SafeImage
                     src={BRAND_ASSETS.logo}
                     alt="AjeebPixels Instagram Profile Logo"
+                    priority
                     className="h-[78px] w-[78px] rounded-full border-[3px] border-white object-cover"
                   />
                 </div>

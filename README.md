@@ -32,7 +32,7 @@ A multi-page showcase website for **AjeebPixels** — a colourful universe of cu
 
 ```text
 ├── public/
-│   └── assets/aistudio/       # Local artwork and official logo
+│   └── assets/images/         # Optimized WebP artwork and official logo
 ├── src/
 │   ├── components/
 │   │   ├── PixelUniverse.tsx  # Animated floating pixels & stars

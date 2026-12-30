@@ -61,6 +61,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 src={BRAND_ASSETS.heroBanner}
                 alt="Official AjeebPixels Pixel Universe Banner"
                 fallbackLabel="AjeebPixels Universe"
+                priority
                 className="aspect-[16/9] w-full object-cover"
               />
             </div>
@@ -68,6 +69,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <SafeImage
                 src={BRAND_ASSETS.logo}
                 alt="Original AjeebPixels Mascot"
+                priority
                 className="h-[62px] w-[62px] rounded-full border-2 border-[#55E8FF] object-cover"
               />
               <div>

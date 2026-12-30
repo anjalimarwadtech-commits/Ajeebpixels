@@ -65,6 +65,7 @@ export function YouTubePage() {
                       src={series.image}
                       alt={series.alt}
                       fallbackLabel={series.title}
+                      priority={idx === 0}
                       className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                     />
                     <span

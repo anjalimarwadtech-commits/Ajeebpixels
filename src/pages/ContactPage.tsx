@@ -46,6 +46,7 @@ export function ContactPage() {
                 <SafeImage
                   src={BRAND_ASSETS.logo}
                   alt="AjeebPixels Mascot"
+                  priority
                   className="h-[84px] w-[84px] rounded-full border-[3px] border-[#F04CCB] object-cover shadow-[0_14px_32px_rgba(240,76,203,0.34)]"
                 />
                 <h2 className="text-[clamp(1.9rem,3.1vw,2.7rem)] font-bold text-[#100B2B]">

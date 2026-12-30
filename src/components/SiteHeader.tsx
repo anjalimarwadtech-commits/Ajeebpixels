@@ -27,6 +27,7 @@ export function SiteHeader({ activePage, onNavigate }: SiteHeaderProps) {
           <SafeImage
             src={BRAND_ASSETS.logo}
             alt="AjeebPixels Official Logo"
+            priority
             className="h-12 w-12 rounded-full border-[2.5px] border-[#55E8FF] object-cover shadow-[0_0_16px_rgba(85,232,255,0.45)]"
           />
           <span className="inline-flex items-center gap-[1px]">
