@@ -56,7 +56,7 @@ export const BRAND_ASSETS = {
   logo: '/assets/images/ajeebpixels_logo.webp',
   heroBanner: '/assets/images/screen_0c158097.webp',
   instagramUrl: 'https://www.instagram.com/ajeebpixels/',
-  youtubeUrl: 'https://youtube.com/@ajeebpixels?si=1_dhE8mX0ZlRSsWC',
+  youtubeUrl: 'https://www.youtube.com/@AjeebPixels',
   email: 'ajeebpixels.official@gmail.com',
 };
 
